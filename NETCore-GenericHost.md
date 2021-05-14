@@ -1,1 +1,2 @@
-Welcome to the LucasBlog wiki!
+# Ref docs:
+https://docs.microsoft.com/en-us/dotnet/core/extensions/generic-host
