@@ -1,4 +1,4 @@
-# 查看端口占用以及使用情况
+# [查看端口占用以及使用情况](https://jingyan.baidu.com/article/ab0b56306d5190c15afa7d21.html)
 + netstat -an: 被打开端口的列表
 + netstat -ano: 端口占用情况
 + netstat -ano | findstr "80": 查看单个端口占用
