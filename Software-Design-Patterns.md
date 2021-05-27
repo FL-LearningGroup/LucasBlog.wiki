@@ -14,3 +14,5 @@
 4. 开闭原则: 类对扩展开发，对修改关闭。
 5. 接口隔离原则: 使用接口封装功能
 6. 里氏替换原则: 基类出现的地方，子类都能替换。
+
+![SoftwareDesignPatterns](https://github.com/FL-LearningGroup/LucasBlog/blob/main/SoftwarePatterns.JPG)
