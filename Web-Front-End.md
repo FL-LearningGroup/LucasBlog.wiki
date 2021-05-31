@@ -5,7 +5,7 @@
 + [React](https://reactjs.org/)： 前端构建组件框架。
 + [Antd](https://ant.design/docs/react/introduce-cn)： 利用React构建的组件库。
 + [Dva](https://dvajs.com/)： 数据流向框架，底层是redux, 进一步抽象，提供简单的API.
-+ [G2](https://g2.antv.vision/zh): 可视化引擎，G2 一套面向常规统计图表，以数据驱动的高交互可视化图形语法，具有高度的易用性和扩展性。使用 G2，你可以无需关注图表各种繁琐的实现细节，一条语句即可使用 Canvas 或 SVG 构建出各种各样的可交互的统计图表
++ [G2](https://g2.antv.vision/zh): 可视化引擎，G2 一套面向常规统计图表，以数据驱动的高交互可视化图形语法，具有高度的易用性和扩展性。
 + [UmjJS](https://umijs.org/): 前端集成的脚手架。
 
 # Antd Design 实战教程
