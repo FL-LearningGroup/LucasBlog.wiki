@@ -36,15 +36,14 @@ export default {
       };
       return state.concat(card)
     },
-    'removeCard'(state, {payload: card}) {
-      return state.filter(item => item.id != card.id);
+    'removeCard'(state, {payload: id}) {
+      return state.filter(item => item.id != id);
     },
   }
 };
 ```
 **pages/PuzzleCard.js**
 ```js
-
 import React, { Component } from 'react';
 import { Card, Button } from 'antd';
 import { connect } from 'dva';
@@ -58,7 +57,7 @@ const mapStateToProps = (state) => ({
 
 const mapDispatchToProps = {
   addCard:() => ({type: "puzzlecards/addCard"}),
-  removeCard:(card) => ({type: "puzzlecards/removeCard", payload: card}),
+  removeCard:(id) => ({type: "puzzlecards/removeCard", payload: id}),
   updateCard:(payload) => ({type: "puzzlecards/updateCard"})
 }
 
@@ -72,7 +71,7 @@ const PuzzleCard = (props) => {
             <Card key={card.id}     
             actions={[
               <EditOutlined onClick={() => updateCard()} key="edit" />,
-              <DeleteOutlined onClick={() => removeCard(card)} key="delete"/>,
+              <DeleteOutlined onClick={() =>{removeCard(card.id)}} key="delete"/>,
             ]}
             hoverable={true}
             style={{marginBottom: '10px'}}
@@ -85,7 +84,7 @@ const PuzzleCard = (props) => {
           );
         })
       }
-      <Button onClick={() => addCard()} size='large'>Add Card</Button>
+      <Button onClick={() => addCard() } size='large'>Add Card</Button>
     </div>
   )
 }
