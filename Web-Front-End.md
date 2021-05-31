@@ -8,6 +8,10 @@
 + [G2](https://g2.antv.vision/zh): 可视化引擎，G2 一套面向常规统计图表，以数据驱动的高交互可视化图形语法，具有高度的易用性和扩展性。
 + [UmjJS](https://umijs.org/): 前端集成的脚手架。
 
+# 跨越问题，CORS
+跨域的问题仅仅在浏览器和服务器之间
+当http协议，地址，端口号有一样不同，就会导致跨域问题
+
 # Antd Design 实战教程
 https://antd-course.ulivz.com/intro.html#%E5%BC%80%E5%A7%8B%E5%AD%A6%E4%B9%A0
 
