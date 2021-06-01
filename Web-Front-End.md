@@ -86,37 +86,43 @@ const mapStateToProps = (state) => ({
 });
 
 const mapDispatchToProps = {
+  initCard:() => ({type: "puzzlecards/initCard"}),
   addCard:() => ({type: "puzzlecards/addCard"}),
   removeCard:(id) => ({type: "puzzlecards/removeCard", payload: id}),
   updateCard:(payload) => ({type: "puzzlecards/updateCard"})
 }
 
-const PuzzleCard = (props) => {
-  const { cardList,addCard,removeCard,updateCard } = props
-  return (
-    <div>
-      {
-          cardList.map(card => {
-          return (
-            <Card key={card.id}     
-            actions={[
-              <EditOutlined onClick={() => updateCard()} key="edit" />,
-              <DeleteOutlined onClick={() =>{removeCard(card.id)}} key="delete"/>,
-            ]}
-            hoverable={true}
-            style={{marginBottom: '10px'}}
-            >
-              <div>Q: {card.setup}</div>
-              <div>
-                <strong>A: {card.punchline}</strong>
-              </div>
-            </Card>
-          );
-        })
-      }
-      <Button onClick={() => addCard() } size='large'>Add Card</Button>
-    </div>
-  )
+class PuzzleCard extends Component {
+  const { cardList,addCard,removeCard,updateCard, initCard } = this.props
+  comonentDidMount(){
+    initCard();
+  }
+  render () {
+	 return (
+		<div>
+		  {
+			  cardList.map(card => {
+			  return (
+				<Card key={card.id}     
+				actions={[
+				  <EditOutlined onClick={() => updateCard()} key="edit" />,
+				  <DeleteOutlined onClick={() =>{removeCard(card.id)}} key="delete"/>,
+				]}
+				hoverable={true}
+				style={{marginBottom: '10px'}}
+				>
+				  <div>Q: {card.setup}</div>
+				  <div>
+					<strong>A: {card.punchline}</strong>
+				  </div>
+				</Card>
+			  );
+			})
+		  }
+		  <Button onClick={() => addCard() } size='large'>Add Card</Button>
+		</div>
+	  )
+ }
 }
 export default connect(mapStateToProps,mapDispatchToProps)(PuzzleCard);
 ```
