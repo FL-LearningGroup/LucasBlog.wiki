@@ -7,3 +7,6 @@
 
 + 显示PublicKey
   - sn.exe -tp MyKey.PublicKey
+
+# 创建强命名程序集
++ csc.exe /keyfile:MyKey.snk Program.cs
