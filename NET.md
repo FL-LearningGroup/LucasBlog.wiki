@@ -16,7 +16,7 @@ Why: 是版本管控，重用，安全的单元。
 程序集由清单和托管模块组成:
 + 清单： 描述了程序集包含的内存
 
-[WindowsLoad.NetProgram](https://github.com/FL-LearningGroup/LucasBlog/blob/main/window-load-.netprogram.JPG)
+![WindowsLoad.NetProgram](https://github.com/FL-LearningGroup/LucasBlog/blob/main/window-load-.netprogram.JPG)
 
 # 创建强命名Assembly并安装到GAC
 ## 密钥
