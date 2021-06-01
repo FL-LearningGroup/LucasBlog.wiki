@@ -26,6 +26,11 @@ https://ant.design/components/card/
 Redux DevTools(Chrome Extension Tool): 展示了中 state 的内容
 
 # Dva
+提供了model和view的帮忙，使用了MVVM.
++ namespace: 标记全局ViewMode.
++ state: Mode.
++ reducer: Action处理器。
++ effect：异步处理器，最终流向reduce/action.
 
 ## [Effects](https://juejin.cn/post/6844903958440329224)
 + call 阻塞 用于调用异步逻辑，支持 promise
