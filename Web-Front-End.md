@@ -48,7 +48,16 @@ import { v4 as uuidv4 } from 'uuid';
 export default {
   namespace: 'puzzlecards',
   state: [],
+  effects: {
+    *initCard(_, {call, put}) {
+       yield call();
+       yield put({type:'initDefaultCard'}); 
+    }
+  },
   reducers: {
+    'initDefaultCard'(state) {
+       ................
+     }
     'addCard'(state) {
       const card = {
         id: uuidv4(),
