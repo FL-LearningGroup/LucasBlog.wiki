@@ -54,8 +54,9 @@ Why: 是版本管控，重用，安全的单元。
 ## 创建强命名程序集
 + csc.exe /keyfile:MyKey.snk Program.cs
 
-## 按照到GAC
+## 安装，卸载到GAC
 + gacutil.exe /i .\Program.dll
++ gacutil.exe /u Program.dll
 
 **必须使用工具(gacutil.exe), 不能手动copy.**
 
