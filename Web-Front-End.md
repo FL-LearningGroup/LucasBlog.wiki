@@ -38,7 +38,7 @@ Redux DevTools(Chrome Extension Tool): 展示了中 state 的内容
 + call 阻塞 用于调用异步逻辑，支持 promise
 + Put 不阻塞 用于触发 action,一般来触发reducer改变state
 
-# Umijs3 use dva
+## Bind Model and View Model
 Umijs3内置了dva， 模型放在models中。
 
 **models/puzzlecard.js**
