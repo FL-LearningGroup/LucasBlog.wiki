@@ -1,4 +1,5 @@
-# 密钥
+# 创建强命名Assembly并安装到GAC
+## 密钥
 + 生成公匙及私匙
   - sn.exe -k MyKey.snk
 
@@ -8,5 +9,5 @@
 + 显示PublicKey
   - sn.exe -tp MyKey.PublicKey
 
-# 创建强命名程序集
+## 创建强命名程序集
 + csc.exe /keyfile:MyKey.snk Program.cs
