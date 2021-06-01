@@ -32,6 +32,8 @@ Redux DevTools(Chrome Extension Tool): 展示了中 state 的内容
 + reducer: Action处理器。
 + effect：异步处理器，最终流向reduce/action.
 
+**connect(mapsToProps,mapsToDispatch)(View)**： 绑定View和ViewModel
+
 ## [Effects](https://juejin.cn/post/6844903958440329224)
 + call 阻塞 用于调用异步逻辑，支持 promise
 + Put 不阻塞 用于触发 action,一般来触发reducer改变state
