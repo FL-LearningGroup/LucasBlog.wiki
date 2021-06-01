@@ -27,6 +27,19 @@ Why: 是版本管控，重用，安全的单元。
 
 ![WindowsLoad.NetProgram](https://github.com/FL-LearningGroup/LucasBlog/blob/main/window-load-.netprogram.JPG)
 
+# 程序集部署
+分为私有部署，和共有部署
+
+## 私有部署
+部署在应用程序根目录下
+
+## 共有部署
+部署在共享的地方。包括指定共享的文件夹，网络上(使用codebase指定文件下载路径)。共有部署必须使用强命名assembly.使用密匙。
+
+# 程序集管理
++ *.exe类型： 在*.exe同目录下创建*.exe.config xml文件。
++ *.dll类型: 在*.dll同目录下创建*.config xml文件。
+
 # 创建强命名Assembly并安装到GAC
 ## 密钥
 + 生成公匙及私匙
