@@ -11,3 +11,7 @@
 
 ## 创建强命名程序集
 + csc.exe /keyfile:MyKey.snk Program.cs
+
+## 按照到GAC
++ gacutil.exe /i .\Program.dll
+**必须使用工具(gacutil.exe), 不能手动copy.**
