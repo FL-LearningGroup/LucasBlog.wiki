@@ -1,1 +1,2 @@
-[ReactLifecycle](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
+# React Lifecycle 
+https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/
