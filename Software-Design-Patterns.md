@@ -16,3 +16,13 @@
 6. 里氏替换原则: 基类出现的地方，子类都能替换。
 
 ![SoftwareDesignPatterns](https://github.com/FL-LearningGroup/LucasBlog/blob/main/SoftwarePatterns.JPG)
+
+## 其它设计模式
++ DDD(Domain driven design):领域驱动模式
+  - wiki: https://en.wikipedia.org/wiki/Domain-driven_design
++ IOC
+  - 知乎: https://www.jianshu.com/p/5aaaf24e6c09
+  - wiki: https://en.wikipedia.org/wiki/Inversion_of_control
++ AOP(Aspect oriented programming): 切面编程，主要作用是把一些和跟核心业务逻辑无关的功能包括日志统计、打点上报、异常处理等。把这些功能抽离出来后，再通过==动态织入==的方式掺入业务逻辑模块中。aop在js中是个被严重忽略的技术点。
+  - 知乎: https://zhuanlan.zhihu.com/p/108666685
+  - wiki: https://en.wikipedia.org/wiki/Aspect-oriented_programming
