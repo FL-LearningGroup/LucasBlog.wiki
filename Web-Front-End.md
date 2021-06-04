@@ -10,6 +10,7 @@
 + [Dva](https://dvajs.com/)： 数据流向框架，底层是redux, 进一步抽象，提供简单的API.
 + [G2](https://g2.antv.vision/zh): 可视化引擎，G2 一套面向常规统计图表，以数据驱动的高交互可视化图形语法，具有高度的易用性和扩展性。
 + [UmjJS](https://umijs.org/): 前端集成的脚手架。
+  - [UmiJS3手册](https://www.bookstack.cn/read/umijs-3.x/docs-README.zh-CN.md)
 
 # 跨越问题，CORS
 跨域的问题仅仅在浏览器和服务器之间
