@@ -26,3 +26,6 @@
 + AOP(Aspect oriented programming): 切面编程，主要作用是把一些和跟核心业务逻辑无关的功能包括日志统计、打点上报、异常处理等。把这些功能抽离出来后，再通过==动态织入==的方式掺入业务逻辑模块中。aop在js中是个被严重忽略的技术点。
   - 知乎: https://zhuanlan.zhihu.com/p/108666685
   - wiki: https://en.wikipedia.org/wiki/Aspect-oriented_programming
+
+## MVC MVVC MVP
+https://www.ruanyifeng.com/blog/2015/02/mvcmvp_mvvm.html
