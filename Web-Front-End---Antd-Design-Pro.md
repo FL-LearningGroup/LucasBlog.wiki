@@ -46,3 +46,13 @@ Loading = {
     action: 'POP'
   },
 ```
+
+# @connect()
+
+```js
+export default connect(({ login, loading }: ConnectState) => ({
+  userLogin: login,
+  submitting: loading.effects["login/login"],
+}))(Login);
+```
+其中login, loading对应model的namespace.
