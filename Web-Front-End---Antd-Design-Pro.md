@@ -31,7 +31,7 @@ Loading = {
 + router
 自动捕获路由变化。
 
-```json
+```js
   router: {
     location: {
       pathname: '/user/login',
