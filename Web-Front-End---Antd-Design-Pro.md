@@ -27,3 +27,21 @@ Loading = {
   }
 */
 ```
+
++ router
+自动捕获路由变化。
+
+```json
+  router: {
+    location: {
+      pathname: '/user/login',
+      search: '?redirect=http%3A%2F%2Flocalhost%3A8000%2F',
+      hash: '',
+      query: {
+        redirect: 'http://localhost:8000/'
+      },
+      key: 'kkc9cy'
+    },
+    action: 'POP'
+  },
+```
