@@ -29,6 +29,7 @@ Loading = {
 ```
 
 + router
+
 自动捕获路由变化。
 
 ```js
