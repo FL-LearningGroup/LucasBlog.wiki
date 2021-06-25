@@ -5,6 +5,8 @@ https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/
 What：提供一些钩子函数来开发者在合适的时间可以介入并进行一些操作。
 
 # Hooks
++ http://www.ruanyifeng.com/blog/2019/09/react-hooks.html
+
 **组件最佳的写法是函数而不是类**。组件类由于使用render, props和高阶组件使得程序变得复杂。
 ```js
 mport React from "react";
